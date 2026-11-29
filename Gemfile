@@ -1,4 +1,12 @@
 source 'https://rubygems.org'
+
+# Libraries required by Jekyll and its plugins under Ruby 4.
+gem 'benchmark'
+gem 'cgi'
+gem 'logger'
+gem 'observer'
+gem 'ostruct'
+
 group :jekyll_plugins do
     gem 'classifier-reborn'
     gem 'jekyll'
