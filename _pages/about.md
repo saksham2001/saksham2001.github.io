@@ -22,6 +22,6 @@ I got my masters at Carnegie Mellon University (CMU) in Electrical and Computer 
 
 Previously, I was an intern at [ETH Zurich](https://ethz.ch/en.html), then worked as a Pre-Doctoral Fellow at the [Indian Institute of Science (IISc)](http://iisc.ac.in), and later as a Visiting Researcher at Khalifa University.
 
-In my free time, I love building and flying drones, capturing breathtaking footage that you can find [here](https://sakshambhutani.xyz/blog/tag/drone/). I'm also a licensed amateur radio operator in the U.S. and India (callsigns: KD3AXL & VU3DTU). I also founded and chaired the [VIT Amateur Radio Club (VARC)](https://vitarc.github.io) (2021-2023). I was the Station Manager for the [Carnegie Tech Radio Club (W3VC)](http://www.w3vc.org) (2025-26). 
+In my free time, I love building and flying drones, capturing breathtaking footage that you can find [here](https://sakshambhutani.xyz/blog/tag/drone/). I'm also a licensed amateur radio operator in the U.S. and India (callsigns: K2GHZ & VU3DTU). I also founded and chaired the [VIT Amateur Radio Club (VARC)](https://vitarc.github.io) (2021-2023). I was the Station Manager for the [Carnegie Tech Radio Club (W3VC)](http://www.w3vc.org) (2025-26).
 
 Per aspera ad astra 💫

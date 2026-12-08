@@ -57,7 +57,7 @@ Apart from buggy, I also worked with the club in Fram2Ham SSTV competition. Fram
 </div>
 
 
-In my first semester, I became a Teaching Assistant for the Introduction to Amateur Radio course (18-059) taught by Tom Zajdel (AA3TZ). During the course I helped in organizing a couple of fun activities including Yagi antenna building lab, and SSTV image reception event, and a fox hunt on our field day. This semester I also got my general grade amateur radio license in the USA (Callsign: **KD3AXL**).
+In my first semester, I became a Teaching Assistant for the Introduction to Amateur Radio course (18-059) taught by Tom Zajdel (AA3TZ). During the course I helped in organizing a couple of fun activities including Yagi antenna building lab, and SSTV image reception event, and a fox hunt on our field day. That semester I also got my U.S. General-class amateur radio license. My current U.S. callsign is **K2GHZ**.
 
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
